@@ -1,0 +1,14 @@
+path: ../dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['redmi-K70']
+
+roboflow:
+  workspace: s-workspace-umkgu
+  project: redmi_k70
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/s-workspace-umkgu/redmi_k70/dataset/1
